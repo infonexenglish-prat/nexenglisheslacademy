@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- High-Performance SEO Tags -->
+    <title>NexEnglish | Elite ESL Academy & Board Exam English Tutoring</title>
+    <meta name="description" content="NexEnglish offers specialized English and ESL coaching for CBSE, ICSE, State Boards (Classes V-XII), and foundational to advanced English fluency packages. Start your confidence journey today.">
+    <meta name="keywords" content="ESL Academy, Spoken English, CBSE English, ICSE English Literature, State Board English, English Fluency, Classes 5-12, Learn English, Online English Classes">
+    <meta name="author" content="NexEnglish Academy">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="NexEnglish : ESL & Academic English Academy">
+    <meta property="og:description" content="Immersive live English coaching. Boost board exam grades and achieve native-level verbal fluency.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://learnwithnexenglish.com">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans (Emulating the Google Sans look) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Outfit', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        googleBlue: '#1a73e8',
+                        googleBlueDark: '#1557b0',
+                        nexNavy: '#0f172a',
+                        nexSlate: '#1e293b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .page-transition {
+            transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+        }
+        /* Custom scrollbar to keep layout looking ultra-premium */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col antialiased selection:bg-blue-100 selection:text-googleBlue">
+
+    <!-- Header / Navigation -->
+    <header class="bg-white border-b border-slate-100 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Google-inspired Logo -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="switchPage('home')">
+                    <svg class="h-11 w-11" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" rx="28" fill="url(#logo-grad)" />
+                        <!-- Bold elegant letter 'N' intertwined with a book/crest element -->
+                        <path d="M30 70V30H41L59 58V30H69V70H58L40 42V70H30Z" fill="white" />
+                        <path d="M72 26C72 29.3137 69.3137 32 66 32C62.6863 32 60 29.3137 60 26C60 22.6863 62.6863 20 66 20C69.3137 20 72 22.6863 72 26Z" fill="#34a853" />
+                        <defs>
+                            <linearGradient id="logo-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#1a73e8" />
+                                <stop offset="1" stop-color="#0f172a" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="ml-3 flex flex-col">
+                        <span class="font-display font-extrabold text-2xl tracking-tight bg-gradient-to-r from-googleBlue to-nexNavy bg-clip-text text-transparent leading-none">
+                            NexEnglish
+                        </span>
+                        <span class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mt-1">ESL ACADEMY</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex space-x-8 lg:space-x-10">
+                    <button onclick="switchPage('home')" id="nav-home" class="font-semibold text-slate-600 hover:text-googleBlue px-1 py-2 text-sm lg:text-base border-b-2 border-transparent transition-all duration-200">
+                        Home
+                    </button>
+                    <button onclick="switchPage('courses')" id="nav-courses" class="font-semibold text-slate-600 hover:text-googleBlue px-1 py-2 text-sm lg:text-base border-b-2 border-transparent transition-all duration-200">
+                        Courses Offered
+                    </button>
+                    <button onclick="switchPage('how-it-works')" id="nav-how-it-works" class="font-semibold text-slate-600 hover:text-googleBlue px-1 py-2 text-sm lg:text-base border-b-2 border-transparent transition-all duration-200">
+                        Class Experience
+                    </button>
+                    <button onclick="switchPage('contact')" id="nav-contact" class="font-semibold text-slate-600 hover:text-googleBlue px-1 py-2 text-sm lg:text-base border-b-2 border-transparent transition-all duration-200">
+                        Contact Us
+                    </button>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 border border-transparent text-sm font-bold rounded-full shadow-md text-white bg-googleBlue hover:bg-googleBlueDark transition-all duration-200 transform hover:scale-[1.02] focus:outline-none">
+                        <i class="fab fa-whatsapp mr-2 text-lg"></i>
+                        Chat on WhatsApp
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-xl text-slate-600 hover:text-googleBlue hover:bg-slate-50 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white shadow-inner">
+            <div class="px-3 pt-3 pb-4 space-y-1">
+                <button onclick="switchPage('home'); toggleMobileMenu();" class="block w-full text-left px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-googleBlue">
+                    Home
+                </button>
+                <button onclick="switchPage('courses'); toggleMobileMenu();" class="block w-full text-left px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-googleBlue">
+                    Courses Offered
+                </button>
+                <button onclick="switchPage('how-it-works'); toggleMobileMenu();" class="block w-full text-left px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-googleBlue">
+                    Class Experience
+                </button>
+                <button onclick="switchPage('contact'); toggleMobileMenu();" class="block w-full text-left px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-googleBlue">
+                    Contact Us
+                </button>
+                <div class="pt-4 pb-2 border-t border-slate-100 px-4">
+                    <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center w-full px-4 py-3 border border-transparent text-base font-bold rounded-xl text-white bg-green-600 hover:bg-green-700 shadow-sm">
+                        <i class="fab fa-whatsapp mr-2 text-xl"></i>
+                        Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINERS -->
+    <main class="flex-grow">
+        
+        <!-- PAGE 1: HOME -->
+        <div id="page-home" class="page-transition block">
+            <!-- Hero Section -->
+            <section class="relative bg-gradient-to-b from-white to-slate-50 overflow-hidden py-16 md:py-28">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                            <span class="inline-flex items-center px-4 py-2 rounded-full text-sm font-bold bg-blue-50 text-googleBlue border border-blue-100">
+                                <span class="h-2.5 w-2.5 rounded-full bg-googleBlue mr-2 animate-pulse"></span>
+                                Top Grades • Professional Communication • Confident English
+                            </span>
+                            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-slate-900 tracking-tight leading-tight">
+                                Unlock Your English Fluency with <span class="text-googleBlue bg-gradient-to-r from-googleBlue to-indigo-600 bg-clip-text text-transparent">NexEnglish</span>
+                            </h1>
+                            <p class="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                                Professional academic tutoring designed for CBSE, ICSE, and State Boards (Classes V-XII). We also offer comprehensive ESL training programs from beginner basics to confident, fluent speakers.
+                            </p>
+                            <div class="pt-4 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-full text-white bg-googleBlue hover:bg-googleBlueDark shadow-lg shadow-blue-500/20 hover:shadow-xl transition-all duration-200 transform hover:scale-[1.02]">
+                                    <i class="fab fa-whatsapp mr-3 text-2xl text-green-400"></i>
+                                    Join Our Next Batch
+                                </a>
+                                <button onclick="switchPage('courses')" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-full text-slate-700 bg-white hover:bg-slate-50 border border-slate-200 shadow-sm transition-all duration-200">
+                                    Explore Curriculums
+                                    <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="lg:col-span-5 relative">
+                            <div class="relative mx-auto w-full max-w-[420px] lg:max-w-none">
+                                <div class="absolute inset-0 bg-gradient-to-tr from-blue-400 to-indigo-500 rounded-3xl transform rotate-3 scale-95 opacity-10 blur-xl"></div>
+                                <div class="bg-white border border-slate-100 rounded-3xl p-8 shadow-xl relative">
+                                    <div class="flex items-center justify-between border-b border-slate-100 pb-5 mb-6">
+                                        <div class="flex items-center space-x-3">
+                                            <div class="h-3.5 w-3.5 rounded-full bg-red-400"></div>
+                                            <div class="h-3.5 w-3.5 rounded-full bg-yellow-400"></div>
+                                            <div class="h-3.5 w-3.5 rounded-full bg-green-400"></div>
+                                        </div>
+                                        <span class="text-xs font-bold text-slate-400 tracking-wider">LEARNING DASHBOARD</span>
+                                    </div>
+                                    <div class="space-y-5">
+                                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 flex items-center space-x-4">
+                                            <div class="p-3.5 bg-blue-100 rounded-lg text-googleBlue text-xl"><i class="fa-solid fa-graduation-cap"></i></div>
+                                            <div>
+                                                <h4 class="font-bold text-slate-800 text-sm">Targeted Curriculum</h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">Aligned with CBSE, ICSE, and Board exam requirements</p>
+                                            </div>
+                                        </div>
+                                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 flex items-center space-x-4">
+                                            <div class="p-3.5 bg-indigo-100 rounded-lg text-indigo-600 text-xl"><i class="fa-solid fa-users"></i></div>
+                                            <div>
+                                                <h4 class="font-bold text-slate-800 text-sm">Small Batch Attention</h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">Focused support with personalized pronunciation guidance</p>
+                                            </div>
+                                        </div>
+                                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 flex items-center space-x-4">
+                                            <div class="p-3.5 bg-emerald-100 rounded-lg text-emerald-600 text-xl"><i class="fa-solid fa-file-pdf"></i></div>
+                                            <div>
+                                                <h4 class="font-bold text-slate-800 text-sm">Worksheets & Practice Sets</h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">Curated PDF notes and tests after every lesson</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About The Academy -->
+            <section class="py-16 md:py-24 bg-white border-y border-slate-100">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="max-w-3xl mx-auto text-center mb-16">
+                        <span class="text-xs font-bold tracking-widest text-googleBlue uppercase">WHO WE ARE</span>
+                        <h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight mt-2">
+                            About NexEnglish Academy
+                        </h2>
+                        <div class="h-1 w-20 bg-googleBlue mx-auto mt-4 rounded-full"></div>
+                        <p class="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed">
+                            At NexEnglish, we believe language is the bridge to academic success and global opportunities. Led by experienced educators, our classes use simplified methods to help students achieve top scores in board examinations, write flawlessly, and speak English with pure confidence.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:shadow-md transition-all duration-200">
+                            <div class="h-12 w-12 rounded-2xl bg-blue-100 text-googleBlue flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-award"></i></div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-3">Academic Excellence</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm">
+                                Complete focus on NCERT and board chapters. From literature summaries to complex grammar rules, we ensure every student is exam-ready and scoring full marks.
+                            </p>
+                        </div>
+                        <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:shadow-md transition-all duration-200">
+                            <div class="h-12 w-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-earth-americas"></i></div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-3">Global Fluency (ESL)</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm">
+                                Structured ESL levels designed for school-going kids, young adults, and professionals. Overcome shyness, build vocabulary, and speak clearly without fear.
+                            </p>
+                        </div>
+                        <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:shadow-md transition-all duration-200">
+                            <div class="h-12 w-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-pencil"></i></div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-3">Structured Practice</h3>
+                            <p class="text-slate-600 leading-relaxed text-sm">
+                                Learning happens through structured worksheets, regular tests, and active speech practice during live interactive class sessions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works (Overview) -->
+            <section class="py-16 md:py-24 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="max-w-3xl mx-auto text-center mb-16">
+                        <span class="text-xs font-bold tracking-widest text-googleBlue uppercase">SIMPLE & EFFECTIVE</span>
+                        <h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight mt-2">
+                            How It Works
+                        </h2>
+                        <div class="h-1 w-20 bg-googleBlue mx-auto mt-4 rounded-full"></div>
+                        <p class="mt-4 text-slate-600">
+                            We follow a simple four-step approach to make learning easy, logical, and highly rewarding for every single learner.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="relative bg-white p-8 rounded-3xl border border-slate-100 shadow-sm text-center">
+                            <span class="absolute top-4 right-6 text-4xl font-extrabold text-slate-100 font-display select-none">01</span>
+                            <div class="h-14 w-14 rounded-full bg-blue-50 text-googleBlue flex items-center justify-center text-xl font-bold mx-auto mb-5 border border-blue-100">1</div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Skill Assessment</h4>
+                            <p class="text-sm text-slate-500 leading-relaxed">
+                                We check your current English skills to understand where you need help.
+                            </p>
+                        </div>
+                        <div class="relative bg-white p-8 rounded-3xl border border-slate-100 shadow-sm text-center">
+                            <span class="absolute top-4 right-6 text-4xl font-extrabold text-slate-100 font-display select-none">02</span>
+                            <div class="h-14 w-14 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl font-bold mx-auto mb-5 border border-indigo-100">2</div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Class Matching</h4>
+                            <p class="text-sm text-slate-500 leading-relaxed">
+                                You get placed in the correct academic board cohort or standard ESL fluency level.
+                            </p>
+                        </div>
+                        <div class="relative bg-white p-8 rounded-3xl border border-slate-100 shadow-sm text-center">
+                            <span class="absolute top-4 right-6 text-4xl font-extrabold text-slate-100 font-display select-none">03</span>
+                            <div class="h-14 w-14 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl font-bold mx-auto mb-5 border border-emerald-100">3</div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Live Classes</h4>
+                            <p class="text-sm text-slate-500 leading-relaxed">
+                                Join fun, live classes with professional slides, easy summaries, and regular feedback.
+                            </p>
+                        </div>
+                        <div class="relative bg-white p-8 rounded-3xl border border-slate-100 shadow-sm text-center">
+                            <span class="absolute top-4 right-6 text-4xl font-extrabold text-slate-100 font-display select-none">04</span>
+                            <div class="h-14 w-14 rounded-full bg-purple-50 text-purple-600 flex items-center justify-center text-xl font-bold mx-auto mb-5 border border-purple-100">4</div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Test & Progress</h4>
+                            <p class="text-sm text-slate-500 leading-relaxed">
+                                Improve day-by-day with solved worksheets, continuous speech practice, and mock tests.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick WhatsApp CTA -->
+            <section class="py-16 bg-slate-950 text-white relative overflow-hidden">
+                <div class="absolute inset-0 opacity-5">
+                    <svg class="h-full w-full" fill="none" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <g stroke="#ffffff" stroke-width="1.5">
+                            <circle cx="200" cy="200" r="100" />
+                            <circle cx="200" cy="200" r="140" />
+                            <line x1="200" y1="0" x2="200" y2="400" />
+                            <line x1="0" y1="200" x2="400" y2="200" />
+                        </g>
+                    </svg>
+                </div>
+                <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-display font-extrabold leading-tight">
+                        Start Your Journey to Impeccable English Today
+                    </h2>
+                    <p class="text-slate-300 max-w-2xl mx-auto text-base sm:text-lg font-normal leading-relaxed">
+                        Have questions about class schedules, batch timings, or monthly pricing? Chat directly with us on WhatsApp for easy guidelines.
+                    </p>
+                    <div class="pt-4">
+                        <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-8 py-4 border border-transparent text-base font-bold rounded-full text-slate-950 bg-white hover:bg-slate-100 shadow-xl transition-all duration-200 transform hover:scale-[1.02]">
+                            <i class="fab fa-whatsapp mr-3 text-2xl text-green-600"></i>
+                            Connect Instantly on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- PAGE 2: COURSES -->
+        <div id="page-courses" class="page-transition hidden">
+            <section class="py-16 md:py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Title Header -->
+                    <div class="max-w-3xl mx-auto text-center mb-16">
+                        <span class="text-xs font-bold tracking-widest text-googleBlue uppercase">Syllabus & Communication Modules</span>
+                        <h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight mt-2">
+                            Academic & English Fluency Portfolios
+                        </h2>
+                        <div class="h-1 w-20 bg-googleBlue mx-auto mt-4 rounded-full"></div>
+                        <p class="mt-4 text-slate-600 leading-relaxed">
+                            Discover high-quality courses custom-tailored for school examinations and professional conversational mastery.
+                        </p>
+                    </div>
+
+                    <!-- Category 1: Academic School Boards -->
+                    <div class="mb-20">
+                        <div class="flex items-center space-x-4 mb-8">
+                            <span class="h-8 w-1.5 bg-googleBlue rounded-full"></span>
+                            <h3 class="text-2xl font-bold text-slate-900 font-display">School Board Academic English (Classes V - XII)</h3>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            
+                            <!-- CBSE -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-3xl p-6 hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div class="h-12 w-12 bg-blue-100 rounded-2xl flex items-center justify-center text-googleBlue text-lg font-extrabold mb-5">CBSE</div>
+                                    <h4 class="text-xl font-bold text-slate-900 mb-2">CBSE English Track</h4>
+                                    <p class="text-xs text-slate-400 font-bold mb-3 tracking-widest uppercase">CLASSES V - XII</p>
+                                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                        Aligned perfectly with the latest NCERT textbooks. Includes structured chapter summaries, step-by-step writing skills (Letter drafting, Notice writing, Articles), and complete grammar drills.
+                                    </p>
+                                    <ul class="space-y-3 mb-6 text-sm text-slate-500 font-semibold">
+                                        <li><i class="fa-solid fa-check text-googleBlue mr-2"></i> NCERT Chapter Explainers</li>
+                                        <li><i class="fa-solid fa-check text-googleBlue mr-2"></i> Grammar & Sentence Rules</li>
+                                        <li><i class="fa-solid fa-check text-googleBlue mr-2"></i> Solved Past Papers & Mocks</li>
+                                    </ul>
+                                </div>
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 rounded-xl border-2 border-googleBlue text-googleBlue hover:bg-googleBlue hover:text-white font-bold text-sm transition-all duration-200">
+                                    Inquire Batch Timings
+                                </a>
+                            </div>
+
+                            <!-- ICSE -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-3xl p-6 hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div class="h-12 w-12 bg-indigo-100 rounded-2xl flex items-center justify-center text-indigo-600 text-lg font-extrabold mb-5">ICSE</div>
+                                    <h4 class="text-xl font-bold text-slate-900 mb-2">ICSE / ISC English Track</h4>
+                                    <p class="text-xs text-slate-400 font-bold mb-3 tracking-widest uppercase">CLASSES V - XII</p>
+                                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                        Deep-dive literature study covering drama, plays, and poetry. We break down complex compositions, advanced functional grammar (Synthesis, Prepositions), and precise essay structures.
+                                    </p>
+                                    <ul class="space-y-3 mb-6 text-sm text-slate-500 font-semibold">
+                                        <li><i class="fa-solid fa-check text-indigo-600 mr-2"></i> Play & Drama Detailed Analysis</li>
+                                        <li><i class="fa-solid fa-check text-indigo-600 mr-2"></i> Functional Grammar Drills</li>
+                                        <li><i class="fa-solid fa-check text-indigo-600 mr-2"></i> Composition Formats Guides</li>
+                                    </ul>
+                                </div>
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 rounded-xl border-2 border-indigo-600 text-indigo-600 hover:bg-indigo-600 hover:text-white font-bold text-sm transition-all duration-200">
+                                    Inquire Batch Timings
+                                </a>
+                            </div>
+
+                            <!-- STATE BOARD -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-3xl p-6 hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div class="h-12 w-12 bg-purple-100 rounded-2xl flex items-center justify-center text-purple-600 text-lg font-extrabold mb-5">STATE</div>
+                                    <h4 class="text-xl font-bold text-slate-900 mb-2">State Board English</h4>
+                                    <p class="text-xs text-slate-400 font-bold mb-3 tracking-widest uppercase">CLASSES V - XII</p>
+                                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                        Step-by-step syllabus coverage matching State Board English textbooks. Includes simple explanations of vocabulary blocks, translation exercises, and basic reading-writing formats.
+                                    </p>
+                                    <ul class="space-y-3 mb-6 text-sm text-slate-500 font-semibold">
+                                        <li><i class="fa-solid fa-check text-purple-600 mr-2"></i> Textbook Chapter Synopses</li>
+                                        <li><i class="fa-solid fa-check text-purple-600 mr-2"></i> Foundational Grammar Guides</li>
+                                        <li><i class="fa-solid fa-check text-purple-600 mr-2"></i> Easy Question-Answer Banks</li>
+                                    </ul>
+                                </div>
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3 rounded-xl border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white font-bold text-sm transition-all duration-200">
+                                    Inquire Batch Timings
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Category 2: ESL Classes -->
+                    <div>
+                        <div class="flex items-center space-x-4 mb-8">
+                            <span class="h-8 w-1.5 bg-emerald-500 rounded-full"></span>
+                            <h3 class="text-2xl font-bold text-slate-900 font-display">ESL Fluency Classes (English Second Language)</h3>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                            <!-- Basic ESL -->
+                            <div class="bg-emerald-50/25 border border-emerald-100 rounded-3xl p-8 hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div class="h-12 w-12 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-seedling"></i></div>
+                                    <h4 class="text-2xl font-bold text-slate-900 mb-2">Basic ESL Foundation</h4>
+                                    <p class="text-xs text-emerald-600 font-bold uppercase tracking-wider mb-4">Fluency & Vocabulary Building</p>
+                                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                        Perfect for absolute beginners, school kids with vernacular backgrounds, and people who understand but cannot form sentences. Focused on core grammar, basic vocab, and correct pronunciation.
+                                    </p>
+                                    <ul class="space-y-3 mb-8 text-sm text-slate-600 font-medium">
+                                        <li><i class="fa-regular fa-circle-check text-emerald-500 mr-2"></i> Simple Daily Dialogues</li>
+                                        <li><i class="fa-regular fa-circle-check text-emerald-500 mr-2"></i> Foundational Sentence Rules</li>
+                                        <li><i class="fa-regular fa-circle-check text-emerald-500 mr-2"></i> Accent & Sound Correction</li>
+                                    </ul>
+                                </div>
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3.5 bg-emerald-600 text-white hover:bg-emerald-700 font-bold text-sm rounded-xl shadow-md transition-all">
+                                    Begin Fluency Journey
+                                </a>
+                            </div>
+
+                            <!-- Intermediate ESL -->
+                            <div class="bg-blue-50/25 border border-blue-100 rounded-3xl p-8 hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div class="h-12 w-12 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-chart-line"></i></div>
+                                    <h4 class="text-2xl font-bold text-slate-900 mb-2">Intermediate ESL Speed</h4>
+                                    <p class="text-xs text-blue-600 font-bold uppercase tracking-wider mb-4">Constructive Conversation</p>
+                                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                        For learners who can construct basic sentences but struggle with pauses, mother-tongue influence, or limited word choices. Focused on active speaking flow and confidence.
+                                    </p>
+                                    <ul class="space-y-3 mb-8 text-sm text-slate-600 font-medium">
+                                        <li><i class="fa-regular fa-circle-check text-blue-500 mr-2"></i> Smooth Talking Patterns</li>
+                                        <li><i class="fa-regular fa-circle-check text-blue-500 mr-2"></i> Intermediate Grammar Drills</li>
+                                        <li><i class="fa-regular fa-circle-check text-blue-500 mr-2"></i> Spontaneous Public Speaking</li>
+                                    </ul>
+                                </div>
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3.5 bg-blue-600 text-white hover:bg-blue-700 font-bold text-sm rounded-xl shadow-md transition-all">
+                                    Level Up Your Speaking
+                                </a>
+                            </div>
+
+                            <!-- Advanced ESL -->
+                            <div class="bg-indigo-50/25 border border-indigo-100 rounded-3xl p-8 hover:shadow-md transition-all flex flex-col justify-between">
+                                <div>
+                                    <div class="h-12 w-12 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-ranking-star"></i></div>
+                                    <h4 class="text-2xl font-bold text-slate-900 mb-2">Advanced ESL Mastery</h4>
+                                    <p class="text-xs text-indigo-600 font-bold uppercase tracking-wider mb-4">Elite Communication & Accent</p>
+                                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                        Designed for professionals, senior students, and global careers. Learn standard accent control, idioms, professional presentations, and writing complex essays and emails.
+                                    </p>
+                                    <ul class="space-y-3 mb-8 text-sm text-slate-600 font-medium">
+                                        <li><i class="fa-regular fa-circle-check text-indigo-500 mr-2"></i> Accent Neutralization</li>
+                                        <li><i class="fa-regular fa-circle-check text-indigo-500 mr-2"></i> Standard Business English</li>
+                                        <li><i class="fa-regular fa-circle-check text-indigo-500 mr-2"></i> Creative & Academic Writing</li>
+                                    </ul>
+                                </div>
+                                <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-3.5 bg-indigo-600 text-white hover:bg-indigo-700 font-bold text-sm rounded-xl shadow-md transition-all">
+                                    Become Elite Speaker
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+
+        <!-- PAGE 3: CLASS EXPERIENCE / RESOURCE AREA -->
+        <div id="page-how-it-works" class="page-transition hidden">
+            <section class="py-16 md:py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Title Header -->
+                    <div class="max-w-3xl mx-auto text-center mb-16">
+                        <span class="text-xs font-bold tracking-widest text-googleBlue uppercase">THE STUDENT ECOSYSTEM</span>
+                        <h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight mt-2">
+                            The NexEnglish Class Experience
+                        </h2>
+                        <div class="h-1 w-20 bg-googleBlue mx-auto mt-4 rounded-full"></div>
+                        <p class="mt-4 text-slate-600 leading-relaxed text-base">
+                            Take a closer look at what our batches are like, how lessons are conducted online, and the custom study resources we share directly with students.
+                        </p>
+                    </div>
+
+                    <!-- 3 Column details: Type, Method, Delivery -->
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-stretch">
+                        
+                        <!-- Col 1: Class Modalities -->
+                        <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 flex flex-col h-full justify-between">
+                            <div>
+                                <div class="h-12 w-12 bg-blue-100 text-googleBlue rounded-2xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-network-wired"></i></div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-4">1. Class Setups</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                    We provide flexible learning setups to make sure every student gets individual attention:
+                                </p>
+                                <div class="space-y-4">
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Interactive Small Batches</h4>
+                                        <p class="text-xs text-slate-500 mt-1">We limit batch sizes to keep lessons highly interactive and ensure every student gets a turn to speak.</p>
+                                    </div>
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Focused School Cohorts</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Dedicated academic classes to match school exams and boards directly.</p>
+                                    </div>
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Pronunciation Focus</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Focused guidance to fix accent gaps and mother-tongue influences.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Col 2: How they are taken -->
+                        <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 flex flex-col h-full justify-between">
+                            <div>
+                                <div class="h-12 w-12 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-display"></i></div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-4">2. Digital Classroom</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                    We use smooth, premium video calling setups to create a pleasant and engaging classroom environment:
+                                </p>
+                                <div class="space-y-4">
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Live HD Online Classes</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Lag-free live voice and video calling. Simple link joins for comfort.</p>
+                                    </div>
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Visual Slides & Summaries</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Engaging, easy-to-read slides, grammar charts, and story summaries.</p>
+                                    </div>
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Instant Spoken Feedback</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Live voice coaching and correction during conversation practice.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Col 3: What they will be provided with -->
+                        <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 flex flex-col h-full justify-between">
+                            <div>
+                                <div class="h-12 w-12 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-folder-open"></i></div>
+                                <h3 class="text-2xl font-bold text-slate-900 mb-4">3. Class Resources</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                                    Every student gets curated reference material directly from our academy for continuous review:
+                                </p>
+                                <div class="space-y-4">
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Custom PDF Worksheets</h4>
+                                        <p class="text-xs text-slate-500 mt-1">High-quality chapter summaries, essay templates, and grammar practice sheets.</p>
+                                    </div>
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Board Exam Mocks</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Full-length trial test papers to build speed, score-boosting formats, and writing style.</p>
+                                    </div>
+                                    <div class="p-4 bg-white rounded-2xl border border-slate-100">
+                                        <h4 class="font-bold text-slate-800 text-sm">Consistent Progress Reviews</h4>
+                                        <p class="text-xs text-slate-500 mt-1">Regular assessments and report cards to track vocabulary goals and improvement areas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Bottom CTA Block -->
+                    <div class="mt-16 bg-gradient-to-r from-googleBlue to-indigo-600 rounded-3xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between shadow-xl">
+                        <div class="mb-6 md:mb-0 max-w-2xl text-center md:text-left">
+                            <h4 class="text-2xl md:text-3xl font-display font-extrabold leading-tight">Want to book an online demo?</h4>
+                            <p class="text-slate-200 text-sm sm:text-base mt-2">Get in touch with us on WhatsApp to schedule an initial speaking check and join a demo batch.</p>
+                        </div>
+                        <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-7 py-4 bg-white text-slate-900 font-bold rounded-full hover:bg-slate-50 transition-all text-sm shadow-md shrink-0">
+                            <i class="fab fa-whatsapp text-green-600 text-xl mr-2.5"></i>
+                            Book Free Demo
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+
+        <!-- PAGE 4: CONTACT US -->
+        <div id="page-contact" class="page-transition hidden">
+            <section class="py-16 md:py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Title Header -->
+                    <div class="max-w-3xl mx-auto text-center mb-16">
+                        <span class="text-xs font-bold tracking-widest text-googleBlue uppercase">SUPPORT DESK</span>
+                        <h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight mt-2">
+                            Contact NexEnglish Academy
+                        </h2>
+                        <div class="h-1 w-20 bg-googleBlue mx-auto mt-4 rounded-full"></div>
+                        <p class="mt-4 text-slate-600 leading-relaxed text-base">
+                            We are highly active across direct chat channels. Find all our verified social and contact options below.
+                        </p>
+                    </div>
+
+                    <div class="max-w-3xl mx-auto">
+                        <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 md:p-12 shadow-md relative overflow-hidden">
+                            <!-- Background accent shape -->
+                            <div class="absolute -right-16 -top-16 h-40 w-40 bg-blue-100 rounded-full blur-3xl opacity-40"></div>
+                            
+                            <h3 class="text-2xl font-bold text-slate-900 mb-8 font-display text-center md:text-left">Academy Contact Details</h3>
+                            
+                            <div class="space-y-6">
+                                <!-- Email Block -->
+                                <div class="flex flex-col md:flex-row items-start md:items-center p-6 bg-white border border-slate-100 rounded-2xl shadow-sm">
+                                    <div class="h-12 w-12 bg-blue-50 text-googleBlue rounded-xl flex items-center justify-center text-xl mb-4 md:mb-0 md:mr-6 shrink-0 border border-blue-100">
+                                        <i class="fa-regular fa-envelope"></i>
+                                    </div>
+                                    <div class="flex-grow">
+                                        <p class="text-xs text-slate-400 font-bold uppercase tracking-wider">OFFICIAL EMAIL</p>
+                                        <a href="mailto:info.nexenglish@gmail.com" class="text-slate-900 font-bold text-lg hover:text-googleBlue transition-colors block mt-1">
+                                            info.nexenglish@gmail.com
+                                        </a>
+                                    </div>
+                                    <div class="mt-4 md:mt-0">
+                                        <a href="mailto:info.nexenglish@gmail.com" class="inline-flex text-xs text-googleBlue bg-blue-50 border border-blue-100 rounded-lg px-3.5 py-2 font-bold hover:bg-googleBlue hover:text-white transition-all">
+                                            Send Email
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- WhatsApp Block -->
+                                <div class="flex flex-col md:flex-row items-start md:items-center p-6 bg-white border border-slate-100 rounded-2xl shadow-sm">
+                                    <div class="h-12 w-12 bg-green-50 text-green-600 rounded-xl flex items-center justify-center text-xl mb-4 md:mb-0 md:mr-6 shrink-0 border border-green-100">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div class="flex-grow">
+                                        <p class="text-xs text-slate-400 font-bold uppercase tracking-wider">WHATSAPP CHAT</p>
+                                        <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="text-slate-900 font-bold text-lg hover:text-green-600 transition-colors block mt-1">
+                                            Click to Chat directly
+                                        </a>
+                                    </div>
+                                    <div class="mt-4 md:mt-0">
+                                        <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="inline-flex text-xs text-green-600 bg-green-50 border border-green-100 rounded-lg px-3.5 py-2 font-bold hover:bg-green-600 hover:text-white transition-all">
+                                            Open WhatsApp
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Social Media Connect Blocks -->
+                                <div class="pt-8 border-t border-slate-100 text-center">
+                                    <p class="text-sm font-bold text-slate-500 mb-5 uppercase tracking-widest">Connect With Us On Social Media</p>
+                                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                                        
+                                        <!-- Facebook -->
+                                        <a href="https://www.facebook.com/share/1FaCZp8zaG/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center px-6 py-3.5 bg-[#1877F2] text-white rounded-xl hover:opacity-90 transition-all font-bold text-sm shadow-sm">
+                                            <i class="fab fa-facebook-square text-xl mr-2.5"></i>
+                                            Follow on Facebook
+                                        </a>
+                                        
+                                        <!-- Instagram -->
+                                        <a href="https://www.instagram.com/learnwithnexenglish?igsh=cHByb3cxcm51ZWd6" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center px-6 py-3.5 bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#F56040] text-white rounded-xl hover:opacity-90 transition-all font-bold text-sm shadow-sm">
+                                            <i class="fab fa-instagram text-xl mr-2.5"></i>
+                                            Follow on Instagram
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center border-b border-slate-900 pb-10">
+                <div class="md:col-span-5 flex flex-col items-center md:items-start space-y-3">
+                    <div class="flex items-center space-x-3 cursor-pointer" onclick="switchPage('home')">
+                        <svg class="h-9 w-9" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="100" height="100" rx="24" fill="#1a73e8" />
+                            <path d="M28 72V28H39.5L58.5 56.5V28H68.5V72H57.5L38 43V72H28Z" fill="white" />
+                        </svg>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-white">
+                            NexEnglish
+                        </span>
+                    </div>
+                    <p class="text-sm text-center md:text-left text-slate-500 max-w-sm">
+                        Elite language and academic coaching designed to elevate speaking, comprehension, and board exam scores.
+                    </p>
+                </div>
+                
+                <div class="md:col-span-4 flex flex-wrap justify-center gap-6 text-sm font-semibold">
+                    <button onclick="switchPage('home')" class="hover:text-white transition-colors">Home</button>
+                    <button onclick="switchPage('courses')" class="hover:text-white transition-colors">Courses</button>
+                    <button onclick="switchPage('how-it-works')" class="hover:text-white transition-colors">Class Experience</button>
+                    <button onclick="switchPage('contact')" class="hover:text-white transition-colors">Contact</button>
+                </div>
+
+                <!-- Footer Social Media Links -->
+                <div class="md:col-span-3 flex justify-center md:justify-end space-x-4">
+                    <a href="https://www.facebook.com/share/1FaCZp8zaG/" target="_blank" rel="noopener noreferrer" class="h-10 w-10 bg-slate-900 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition-all" title="Visit Facebook Page">
+                        <i class="fab fa-facebook-f text-sm"></i>
+                    </a>
+                    <a href="https://www.instagram.com/learnwithnexenglish?igsh=cHByb3cxcm51ZWd6" target="_blank" rel="noopener noreferrer" class="h-10 w-10 bg-slate-900 rounded-full flex items-center justify-center hover:bg-pink-600 hover:text-white transition-all" title="Visit Instagram Page">
+                        <i class="fab fa-instagram text-sm"></i>
+                    </a>
+                    <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="h-10 w-10 bg-green-950/40 hover:bg-green-600 rounded-full flex items-center justify-center text-green-400 hover:text-white transition-all" title="WhatsApp Chat">
+                        <i class="fab fa-whatsapp text-sm"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-600">
+                <p>&copy; 2026 NexEnglish : ESL Academy. All rights reserved.</p>
+                <p class="mt-2 sm:mt-0 font-semibold uppercase tracking-wider">Designed by Senior Web Developers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile WhatsApp CTA -->
+    <a href="https://wa.me/message/7PZUON5CAE7PA1" target="_blank" rel="noopener noreferrer" class="md:hidden fixed bottom-6 right-6 h-14 w-14 bg-green-600 text-white rounded-full flex items-center justify-center shadow-xl hover:bg-green-700 transition-all duration-200 z-50 transform hover:scale-105" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Page Switcher Logic Script -->
+    <script>
+        // Store current page state
+        let currentPage = 'home';
+
+        // Array of navigation items for active styling mapping
+        const navItems = ['home', 'courses', 'how-it-works', 'contact'];
+
+        function switchPage(pageId) {
+            // Unhide the requested page, hide the rest
+            navItems.forEach(item => {
+                const pageElement = document.getElementById(`page-${item}`);
+                const navElement = document.getElementById(`nav-${item}`);
+                
+                if (item === pageId) {
+                    // Update Page Visibility
+                    pageElement.classList.remove('hidden');
+                    pageElement.classList.add('block');
+                    
+                    // Fade-in effect trigger
+                    pageElement.style.opacity = '0';
+                    pageElement.style.transform = 'translateY(8px)';
+                    setTimeout(() => {
+                        pageElement.style.opacity = '1';
+                        pageElement.style.transform = 'translateY(0px)';
+                    }, 40);
+
+                    // Update Active Navigation Item Styles (Desktop)
+                    if (navElement) {
+                        navElement.classList.remove('text-slate-600', 'border-transparent');
+                        navElement.classList.add('text-googleBlue', 'border-googleBlue');
+                    }
+                } else {
+                    // Hide Unselected Pages
+                    pageElement.classList.remove('block');
+                    pageElement.classList.add('hidden');
+
+                    // Reset Navigation Styles
+                    if (navElement) {
+                        navElement.classList.remove('text-googleBlue', 'border-googleBlue');
+                        navElement.classList.add('text-slate-600', 'border-transparent');
+                    }
+                }
+            });
+
+            // Smoothly scroll back to the top on transition
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            currentPage = pageId;
+        }
+
+        // Toggle mobile navigation menu expansion
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        }
+
+        // Mobile menu click binder
+        document.getElementById('mobile-menu-button').addEventListener('click', toggleMobileMenu);
+
+        // Run styling on load to mark Home tab active
+        window.onload = function() {
+            switchPage('home');
+        }
+    </script>
+</body>
+</html>
